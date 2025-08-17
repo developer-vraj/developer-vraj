@@ -1,58 +1,59 @@
-<!-- Banner -->
-<h1 align="center">Hi 👋, I'm Vraj Patel</h1>
-<h3 align="center">B.Sc-IT Student at Parul University | Vadodara, Gujarat</h3>
+<!-- Title -->
+<h1 align="center">✨ Hi, I'm Vraj Patel ✨</h1>
+<h3 align="center">B.Sc-IT Student @ Parul University | Vadodara, Gujarat</h3>
 
 ---
 
 ## 🚀 About Me
-- 🎓 Currently pursuing **B.Sc in Information Technology** at **Parul University**  
+- 🎓 Pursuing **B.Sc in Information Technology** at **Parul University**  
 - 💻 Passionate about **Full-Stack Development & Modern Web Apps**  
 - 🌱 Learning **React | Node.js | Express | MongoDB**  
-- 🤝 Open to **collaborations & open-source contributions**  
+- ⚡ Loves turning **ideas into real projects**  
+- 🤝 Open to **collaboration & open-source contributions**  
 
 ---
 
 ## 🔥 Featured Project
-### [DHCR – Digital Health Care Record](https://github.com/developer-vraj/DHCR)
-A modern digital healthcare system built with **React (Vite) + Material UI + Recharts + Firebase**.  
-📌 Features include:
-- Interactive health dashboards & charts  
-- Fitness and diet planner  
-- AI-based health coaching  
-- Medical record management  
-- Notifications & reminders  
-- PWA ready  
+### [DHCR – Digital Health Care Record](https://github.com/developer-vraj/DHCR)  
+A modern digital healthcare platform built with **React (Vite) + Material UI + Recharts + Firebase**.  
 
-🌐 **Live Demo:** [vrajdhcr.netlify.app](https://vrajdhcr.netlify.app/)
+**✨ Features:**
+- 📊 Interactive health dashboards & charts  
+- 🏋️ Fitness & diet planner  
+- 🤖 AI-based health coaching  
+- 📂 Digital medical record management  
+- 🔔 Smart reminders & notifications  
+- 📱 PWA support  
+
+🌐 **Live Demo:** [vrajdhcr.netlify.app](https://vrajdhcr.netlify.app/)  
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 🛠️ Tech Stack
+
+<div align="center">
+
+| **Category** | **Technologies** |
+|--------------|------------------|
+| 🌐 **Frontend** | <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,materialui" height="40"/> <br/> React, Vite, Tailwind, MUI |
+| ⚙️ **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express" height="40"/> <br/> Node.js, Express |
+| 🗄️ **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" height="40"/> <br/> MongoDB, MySQL, Firebase |
+| 🛠️ **Tools** | <img src="https://skillicons.dev/icons?i=git,github,linux,vscode" height="40"/> <br/> Git, GitHub, Linux, VS Code |
+| 💡 **Languages** | <img src="https://skillicons.dev/icons?i=js,ts,java,python,c" height="40"/> <br/> JavaScript, TypeScript, Java, Python, C |
+
+</div>
+
+---
+
+## 📊 GitHub Stats & Activity
 
 <p align="center">
-<!-- Languages -->
-<img src="https://skillicons.dev/icons?i=js,ts,java,python,c" height="40" />
-<br/>
-<!-- Frontend -->
-<img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind,materialui" height="40" />
-<br/>
-<!-- Backend -->
-<img src="https://skillicons.dev/icons?i=nodejs,express" height="40" />
-<br/>
-<!-- Database -->
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase" height="40" />
-<br/>
-<!-- Tools -->
-<img src="https://skillicons.dev/icons?i=git,github,linux,vscode" height="40" />
+  <img src="https://github-readme-stats.vercel.app/api?username=developer-vraj&show_icons=true&theme=radical" height="165"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=developer-vraj&theme=radical" height="165"/>
 </p>
 
----
-
-## 📊 GitHub Stats
-
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=developer-vraj&show_icons=true&theme=tokyonight" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=developer-vraj&layout=compact&theme=tokyonight" height="165"/>
+  <img src="https://github-profile-trophy.vercel.app/?username=developer-vraj&theme=radical&margin-w=10&margin-h=10&no-bg=true" />
 </p>
 
 ---
@@ -63,7 +64,8 @@ A modern digital healthcare system built with **React (Vite) + Material UI + Rec
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=developer-vraj&label=Profile%20Views&color=blue&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=developer-vraj&label=Profile%20Views&color=blue&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/developer-vraj?label=Followers&style=social" alt="GitHub Followers" />
 </p>
 
 ---
